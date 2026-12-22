@@ -1,0 +1,15 @@
+---
+layout: post
+title:  "TuiView 1.3.8 released"
+date:   2026-12-22 10:00:00 +1000
+categories: ubarsc update TuiView
+---
+
+[TuiView](https://tuiview.org/) 1.3.8 has been released. 
+
+This is mainly a bugfix release. There has been a fix for 
+zooming to the extents of a reprojected vector, support
+for datetime raster attribute columns and a couple of new signals
+have been added to assist the development of plugins.
+
+For more information see the [list of changes](https://github.com/ubarsc/tuiview/blob/master/CHANGES.txt).
